@@ -66,7 +66,7 @@ runs:
   # every release names the engine it just built. Editing it in a release PR
   # only conflicts with the commit the workflow pushes. On main between
   # releases it names the most recent release's image — see docs/RELEASING.md.
-  image: 'docker://ghcr.io/threatcl/drift-action@sha256:656be1acef4bf0a3ede31cffd40cc3839c007f80559f825f9308dbb16281cc82'
+  image: 'docker://ghcr.io/threatcl/drift-action@sha256:a19e683c296df4693748a536c19e1fcb5ab2817df124b43ef73c9720caff29e5'
   env:
     # Every key is forwarded unconditionally; the engine reads only the one
     # its configured provider names in api_key_env, and an unset input arrives
